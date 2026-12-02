@@ -103,7 +103,7 @@ Use the application at your own responsibility.
 ## Community
 
 - **Telegram:** https://t.me/UnlockToolProject
-- **Reddit:** https://www.reddit.com/u/UnlockToolDev/s/gWs3DGwZuZ
+- **Reddit:** https://www.reddit.com/u/UnlockToolDev/s/gWs3DGwZuZ (banned)
 
 ## License
 
