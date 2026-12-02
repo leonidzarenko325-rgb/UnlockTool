@@ -103,7 +103,7 @@ UnlockTool выполняет операции, которые могут изм
 ## Сообщество
 
 - **Telegram:** https://t.me/UnlockToolProject
-- **Reddit:** https://www.reddit.com/u/UnlockToolDev/s/gWs3DGwZuZ
+- **Reddit:** https://www.reddit.com/u/UnlockToolDev/s/gWs3DGwZuZ (забанен)
 
 ## Лицензия
 
