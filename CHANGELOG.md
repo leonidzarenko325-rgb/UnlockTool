@@ -3,12 +3,28 @@
 
 All notable changes to UnlockTool are documented in this file.
 
-All notable changes to UnlockTool are documented in this file.
+## [2.0.0] — 2026-12-09
+
+### Added
+- Added a separate command-line edition: `UnlockToolCLI.exe`.
+- Added a text-based console menu.
+- Added Russian and English language support for CLI.
+- Added Unicode console input and output support for correct Cyrillic display.
+- Added access to available system maintenance and diagnostic tools through CLI.
+
+### Improved
+- Updated the project to provide both GUI and CLI applications.
+- Improved Russian-language console output.
+- Preserved the existing GUI as a separate application.
+- Updated project documentation.
+
+### Release
+- First stable 2.0.0 release.
+- GUI and CLI are distributed as separate executables.
 
 ## [2.0.0-beta] — 2026-12-02
 
 ### Interface
-
 - Introduced a major graphical interface redesign.
 - Added refined gradient styling and visual effects.
 - Improved dashboard layout and information presentation.
@@ -18,14 +34,12 @@ All notable changes to UnlockTool are documented in this file.
 - Improved application branding and visual consistency.
 
 ### Animations
-
 - Added centralized animation settings.
 - Improved navigation and interaction animations.
 - Added animation speed configuration.
 - Improved animation behavior and responsiveness.
 
 ### Improvements
-
 - Improved overall application usability.
 - Refined visual consistency across application sections.
 - Preserved the existing Win32 and GDI+ architecture.
@@ -33,16 +47,9 @@ All notable changes to UnlockTool are documented in this file.
 - Built the Release executable at approximately 3.3 MB.
 
 ### Testing
-
 - Verified application startup without Visual Studio.
 - Verified that application pages open correctly.
 - Verified that interface animations work smoothly.
-
-### Release Status
-
-- Version 2.0.0 Beta.
-- Testing and compatibility verification are ongoing.
-
 
 ## [1.2.0] — 2026-11-18
 
@@ -136,12 +143,12 @@ All notable changes to UnlockTool are documented in this file.
 
 ---
 
-
 ## Versioning
 
 - **1.0.x** — Initial release and maintenance updates.
 - **1.1.x** — Interface redesign and feature improvements.
 - **1.2.x** — Interface refinement and navigation improvements.
-- **2.0.x** — Major interface redesign and further application improvements.
+- **2.0.x** — Major interface redesign and the addition of a separate CLI edition.
+
 
 
