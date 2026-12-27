@@ -136,7 +136,7 @@ Use this application at your own risk.
 
 ## Community
 
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/UnlockToolProject)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/UnlockToolProject)
 
 ## License
 
