@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UnlockTool/UnlockTool.vcxproj" Id="d778bf0c-633b-4219-9896-534343fece5c" />
+  <Project Path="UnlockToolCLI/UnlockToolCLI.vcxproj" Id="5128d3b7-2c68-4b42-ba33-5a356ac3e39e" />
+</Solution>
